@@ -1,0 +1,95 @@
+{
+  "schema": "pc-candidate-v1",
+  "problem_id": "PC-003038",
+  "title": "Exact fourth-order vertex-correction decomposition and finite-basis audit of the L=6 single-carrier Holstein ring",
+  "status": "partially_resolved",
+  "contribution_type": "exact_perturbation_theory_decomposition_and_holstein_polaron_archive_audit",
+  "arithmetic": "exact_python_fractions_and_stdlib_math_zero_external_dependencies",
+  "real_crystal_dft_solved": false,
+  "model": {
+    "name": "1D Holstein ring in Lee-Low-Pines (electron) frame at total momentum K=0",
+    "L": 6,
+    "hopping_t": 1,
+    "local_cutoffs_m": [4, 5, 6],
+    "phonon_frequencies_omega": [0.5, 1.5],
+    "coupling_range_lambda": [0.05, 3.0],
+    "samples_per_curve": 128
+  },
+  "exact_rational_rs_results": {
+    "omega_0.5": {
+      "s1": "130/189",
+      "s2": "10124/11907",
+      "c4_NC": "2275369/11252115",
+      "c4_X": "-47573/178605",
+      "c4_tot": "-144346/2250423",
+      "atomic_limit_cancel": ["4", "-4"],
+      "extrapolation_abs_error": 3.71e-5
+    },
+    "omega_1.5": {
+      "s1": "518/1485",
+      "s2": "109804/735075",
+      "c4_NC": "149031479/849011625",
+      "c4_X": "-142529/571725",
+      "c4_tot": "-8946298/121287375",
+      "atomic_limit_cancel": ["4/3", "-4/3"],
+      "extrapolation_abs_error": 9.4e-6
+    }
+  },
+  "results_audit": {
+    "manifest_files_verified": 8,
+    "records_verified": 768,
+    "max_g_err": 0.0,
+    "max_E2_err": 0.0,
+    "max_Z2_err": 0.0,
+    "max_local_P_norm_err": 1.69e-14,
+    "min_E_minus_lower_bound": 0.047491,
+    "max_E5_minus_E4": -2.333e-7,
+    "max_E6_minus_E5": -2.458e-9,
+    "variational_ordering_strict": true,
+    "strong_coupling_endpoints_lam_3": [
+      {
+        "omega": 0.5,
+        "alpha_LF": 12.0,
+        "E4": -4.047974,
+        "E5": -4.338759,
+        "E6": -4.604255,
+        "E2": -4.063492,
+        "Z4": 0.156904,
+        "Z5": 0.08751,
+        "Z6": 0.045191,
+        "Z2": 0.281629,
+        "P4_top": 0.089633,
+        "P5_top": 0.069303,
+        "P6_top": 0.060081
+      },
+      {
+        "omega": 1.5,
+        "alpha_LF": 4.0,
+        "E4": -5.248071,
+        "E5": -5.600064,
+        "E6": -5.84734,
+        "E2": -5.139394,
+        "Z4": 0.285427,
+        "Z5": 0.190355,
+        "Z6": 0.131085,
+        "Z2": 0.426548,
+        "P4_top": 0.070955,
+        "P5_top": 0.044785,
+        "P6_top": 0.028646
+      }
+    ]
+  },
+  "verification": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 sh verify.sh",
+    "check_output_sha256": "3cee360f927657f5381a29a8e51a2136acfca9f024f9548e452699adcb33bd51",
+    "byte_identical_two_runs": true,
+    "tamper_tests_rejected": 12,
+    "tamper_tests_total": 12
+  },
+  "literature_references": [
+    "https://arxiv.org/abs/2204.05930",
+    "https://arxiv.org/abs/2507.01897",
+    "https://arxiv.org/abs/1711.01493",
+    "https://arxiv.org/abs/2206.01593"
+  ]
+}
